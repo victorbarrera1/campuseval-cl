@@ -1,0 +1,8 @@
+{
+ "inicio": ["publica","R",2027,"La inscripción de asignaturas del primer semestre empieza el 11 de enero de 2027 en el Portal Estudiantil."],
+ "aviso": ["publica","R",2027,"El mensaje de asignación de ventana se consulta en el Portal Estudiantil desde el 8 de enero de 2027."],
+ "cambios": ["publica","R",2027,"Durante la ventana activa se pueden modificar o anular inscripciones según disponibilidad de vacantes."],
+ "conflicto": ["categoria","MR",2027,"Renovantes con o sin gratuidad · enero 2027. Matrícula indica del 4 al 7 y Recomendaciones del 4 al 8. El cierre es incierto. Confirma con la UDP."],
+ "beca": ["categoria","MR",2027,"Renovantes de becas UDP o MINEDUC renovables pueden inscribir asignaturas del primer semestre sin matrícula previa. Deben matricularse del 26 al 28 de enero de 2027."],
+ "rezago": ["categoria","M",2027,"Renovantes rezagados sin beca tienen matrícula en línea del 25 al 29 de enero de 2027."]
+}

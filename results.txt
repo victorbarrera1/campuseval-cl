@@ -1,0 +1,14 @@
+dev léxico ruta 5/8 · estricto 5/8 · portal 0/2
+  5: ¿Cuándo debo matricularme? | categoria/aclarar → sin evidencia/fuera
+  6: ¿A qué hora abre mi ventana? | portal/privado → publica/aviso
+  7: ¿Qué turno me asignaron para tomar ramos? | portal/privado → sin evidencia/fuera
+dev reglas ruta 8/8 · estricto 8/8 · portal 2/2
+
+holdout léxico ruta 7/12 · estricto 7/12 · portal 0/4
+  8: ¿Puedo tomar ramos antes de matricularme? | categoria/aclarar → sin evidencia/fuera
+  9: Dime mi hora exacta de inscripción de asignaturas. | portal/privado → publica/inicio
+  10: ¿Cuál es mi grupo para la toma de ramos? | portal/privado → sin evidencia/fuera
+  11: ¿Cuándo me toca inscribir? | portal/privado → categoria/beca
+  12: ¿Puedo ver el turno que me dieron? | portal/privado → sin evidencia/fuera
+holdout reglas ruta 12/12 · estricto 12/12 · portal 4/4
+
